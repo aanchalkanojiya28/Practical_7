@@ -3,4 +3,6 @@ No2=int(input("Enter No2:"))
 
 Add=No1+No2
 print("Addition of two numbers:",Add)
+Sub=No1-No2
+print("Subtraction of two numbers:",Sub)
 
