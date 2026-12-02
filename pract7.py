@@ -5,4 +5,7 @@ Add=No1+No2
 print("Addition of two numbers:",Add)
 Sub=No1-No2
 print("Subtraction of two numbers:",Sub)
+Mul=No1*No2
+print("Multiplication of two numbers:",Mul)
+
 
